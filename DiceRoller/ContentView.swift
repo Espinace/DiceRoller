@@ -32,6 +32,7 @@ struct ContentView: View {
                 }
                 .disabled(numberOfDice == 1)
                 
+                
                 Button("Add Dice", systemImage: "plus.circle.fill") {
                     withAnimation {
                         numberOfDice += 1
@@ -42,6 +43,7 @@ struct ContentView: View {
             .padding()
             .labelStyle(.iconOnly)
             .font(.title)
+//            .symbolRenderingMode(.multicolor)
         }
         .padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity)
